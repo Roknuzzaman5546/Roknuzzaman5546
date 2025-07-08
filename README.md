@@ -3,7 +3,7 @@
 
 ## A passionate frontend developer from Bangladesh
 
-- 🌱 I’m currently learning ...next.js,Python
+- 🏢 I'm currently working as a junior Software Developer at Bangladesh associate of it solution
 - 📫 How to reach me: ...roknuzzamansojib78@gmail.com
 - 📫 Potfolio: ...https://roknuzzaman-portfolio.web.app
 - ⚡ Fun fact: ...I love travel & coding
