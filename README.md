@@ -1,4 +1,4 @@
-![alt text](https://i.ibb.co/6gZCkCq/Untitled-1-1.jpg)
+![alt text](https://i.ibb.co.com/cSkZFZwz/linkedin-cover.png)
 #      Hey There👋I'm Roknuzzaman
 
 ## A passionate frontend developer from Bangladesh
