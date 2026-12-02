@@ -1,4 +1,4 @@
-![alt text](https://i.ibb.co.com/svfGJ9YL/github-cover.png)
+![alt text](https://i.ibb.co.com/GfDksnXv/github-cover-v2.png)
 #      Hey There👋I'm Roknuzzaman
 
 ## A passionate frontend developer from Bangladesh
